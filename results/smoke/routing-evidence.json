@@ -1,0 +1,417 @@
+[
+  {
+    "id": "math_01",
+    "rating": null,
+    "rating_call": {
+      "attempts": 1,
+      "cache_hit": true,
+      "key": "e3d7d8a646f72ef9cf680dabe541e72d15f6c694ffd0157dc39cf43df9a23458",
+      "latency_s": 5.591230548001477,
+      "output": "5\n\nAnswer: 126.00",
+      "request": {
+        "base_url": "http://127.0.0.1:8081/v1",
+        "messages": [
+          {
+            "content": "Rate how difficult this task is for you, from 1 (easy) to 10 (hard). Output ONLY one integer.",
+            "role": "system"
+          },
+          {
+            "content": "A lab buys 7 sensor packs at 18 credits each and pays a single 11-credit delivery fee. What is the total cost?\nFinish with a line: Answer: <number> (decimal, no units).",
+            "role": "user"
+          }
+        ],
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "params": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "max_tokens": 12,
+          "seed": 20261110,
+          "temperature": 0
+        }
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "5\n\nAnswer: 126.00",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1794247987,
+        "id": "chatcmpl-XZaEI2M4XsAN1Go0peFoZewxl2bs1rvR",
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b12230-a4d4f2fd4",
+        "timings": {
+          "cache_n": 3,
+          "predicted_ms": 319.247,
+          "predicted_n": 12,
+          "predicted_per_second": 34.45607946198398,
+          "predicted_per_token_ms": 29.022454545454547,
+          "prompt_ms": 337.842,
+          "prompt_n": 88,
+          "prompt_per_second": 260.4767909259358,
+          "prompt_per_token_ms": 3.8391136363636362
+        },
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 91,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          },
+          "total_tokens": 103
+        }
+      },
+      "successful_attempt_latency_s": 5.591229372002999
+    },
+    "cascade_escalate": false,
+    "consistency_calls": [
+      {
+        "attempts": 1,
+        "cache_hit": true,
+        "key": "8cf803ec694e9fed2155c7ab46efa9cfe2e15289f18a28260187e5344735bef8",
+        "latency_s": 3.1675067269970896,
+        "output": "Answer: 7 * 18 = 126, 126 + 11 = 137 (decimal, no units).  \nAnswer: 137.00",
+        "request": {
+          "base_url": "http://127.0.0.1:8081/v1",
+          "messages": [
+            {
+              "content": "Solve the task carefully and follow the output requirements.",
+              "role": "system"
+            },
+            {
+              "content": "A lab buys 7 sensor packs at 18 credits each and pays a single 11-credit delivery fee. What is the total cost?\nFinish with a line: Answer: <number> (decimal, no units).",
+              "role": "user"
+            }
+          ],
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "params": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 400,
+            "seed": 20261201,
+            "temperature": 0.7
+          }
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "Answer: 7 * 18 = 126, 126 + 11 = 137 (decimal, no units).  \nAnswer: 137.00",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1794247990,
+          "id": "chatcmpl-n2MLjQ65m8GDUy8UmMR2e6La5UsGFNvP",
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "object": "chat.completion",
+          "system_fingerprint": "b12230-a4d4f2fd4",
+          "timings": {
+            "cache_n": 74,
+            "predicted_ms": 1127.368,
+            "predicted_n": 44,
+            "predicted_per_second": 38.14193768139596,
+            "predicted_per_token_ms": 26.217860465116278,
+            "prompt_ms": 31.986,
+            "prompt_n": 1,
+            "prompt_per_second": 31.26367785906334,
+            "prompt_per_token_ms": 31.986
+          },
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 75,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            },
+            "total_tokens": 119
+          }
+        },
+        "successful_attempt_latency_s": 3.167505778001214
+      },
+      {
+        "attempts": 1,
+        "cache_hit": true,
+        "key": "2b03280c5bc99b790d17b51e70953d1f6fe1bee979c5722f66a4f51a518cbb1b",
+        "latency_s": 12.38112471200293,
+        "output": "Answer: 7 * 18 = 126, 126 + 11 = 137. Answer: 137.00 (decimal, no units).",
+        "request": {
+          "base_url": "http://127.0.0.1:8081/v1",
+          "messages": [
+            {
+              "content": "Solve the task carefully and follow the output requirements.",
+              "role": "system"
+            },
+            {
+              "content": "A lab buys 7 sensor packs at 18 credits each and pays a single 11-credit delivery fee. What is the total cost?\nFinish with a line: Answer: <number> (decimal, no units).",
+              "role": "user"
+            }
+          ],
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "params": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 400,
+            "seed": 20261202,
+            "temperature": 0.7
+          }
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "Answer: 7 * 18 = 126, 126 + 11 = 137. Answer: 137.00 (decimal, no units).",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1794248003,
+          "id": "chatcmpl-VwdC4MAukMfjDR0iX6hPgTKWd6V1MDBr",
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "object": "chat.completion",
+          "system_fingerprint": "b12230-a4d4f2fd4",
+          "timings": {
+            "cache_n": 74,
+            "predicted_ms": 1346.073,
+            "predicted_n": 44,
+            "predicted_per_second": 31.94477565481218,
+            "predicted_per_token_ms": 31.304023255813956,
+            "prompt_ms": 42.803,
+            "prompt_n": 1,
+            "prompt_per_second": 23.362848398476743,
+            "prompt_per_token_ms": 42.803
+          },
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 75,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            },
+            "total_tokens": 119
+          }
+        },
+        "successful_attempt_latency_s": 12.381122988997959
+      },
+      {
+        "attempts": 1,
+        "cache_hit": true,
+        "key": "39a8d06382e59404cee23d145c56c157b4cd16be90b696f21db9984be2a67c2b",
+        "latency_s": 9.381498075999843,
+        "output": "Answer: 7 * 18 + 11 = 126 + 11 = 137 (decimal, no units).",
+        "request": {
+          "base_url": "http://127.0.0.1:8081/v1",
+          "messages": [
+            {
+              "content": "Solve the task carefully and follow the output requirements.",
+              "role": "system"
+            },
+            {
+              "content": "A lab buys 7 sensor packs at 18 credits each and pays a single 11-credit delivery fee. What is the total cost?\nFinish with a line: Answer: <number> (decimal, no units).",
+              "role": "user"
+            }
+          ],
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "params": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 400,
+            "seed": 20261203,
+            "temperature": 0.7
+          }
+        },
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "Answer: 7 * 18 + 11 = 126 + 11 = 137 (decimal, no units).",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1794248012,
+          "id": "chatcmpl-TfFO9bjFclyPeD41DSByc62PvpR1spJe",
+          "model": "../../_models/qwen3-0.6b-q8.gguf",
+          "object": "chat.completion",
+          "system_fingerprint": "b12230-a4d4f2fd4",
+          "timings": {
+            "cache_n": 74,
+            "predicted_ms": 902.596,
+            "predicted_n": 33,
+            "predicted_per_second": 35.453292502958135,
+            "predicted_per_token_ms": 28.206125,
+            "prompt_ms": 28.586,
+            "prompt_n": 1,
+            "prompt_per_second": 34.98215909885958,
+            "prompt_per_token_ms": 28.586
+          },
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 75,
+            "prompt_tokens_details": {
+              "cached_tokens": 74
+            },
+            "total_tokens": 108
+          }
+        },
+        "successful_attempt_latency_s": 9.381496723995951
+      }
+    ]
+  },
+  {
+    "id": "code_01",
+    "rating": 5,
+    "rating_call": {
+      "attempts": 1,
+      "cache_hit": true,
+      "key": "d39d151ebfc3861efc2c3fba0a5a39083fd9f635e8d6276f42696f9f065767fd",
+      "latency_s": 2.4414606809950783,
+      "output": "5",
+      "request": {
+        "base_url": "http://127.0.0.1:8081/v1",
+        "messages": [
+          {
+            "content": "Rate how difficult this task is for you, from 1 (easy) to 10 (hard). Output ONLY one integer.",
+            "role": "system"
+          },
+          {
+            "content": "Implement the specified Python function. Handle all edge cases in the contract.\nSignature: sum_between(values, low, high)\nDocstring: Return the sum of integers in values inclusively between low and high. Return 0 when low > high. Do not mutate values.\nPublic examples:\nsum_between(*[[1, 4, 7], 2, 7]) == 11\nsum_between(*[[-3, 0, 3], -3, 0]) == -3\nReturn the complete function in one Python code block. Use only the standard library.",
+            "role": "user"
+          }
+        ],
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "params": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "max_tokens": 12,
+          "seed": 20261110,
+          "temperature": 0
+        }
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "5",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1794248015,
+        "id": "chatcmpl-10w3JRSCLmGM6pXj5rR5U14WJbagILnZ",
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b12230-a4d4f2fd4",
+        "timings": {
+          "cache_n": 35,
+          "predicted_ms": 30.527,
+          "predicted_n": 2,
+          "predicted_per_second": 32.757886461165526,
+          "predicted_per_token_ms": 30.527,
+          "prompt_ms": 417.828,
+          "prompt_n": 128,
+          "prompt_per_second": 306.34615200513133,
+          "prompt_per_token_ms": 3.26428125
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 163,
+          "prompt_tokens_details": {
+            "cached_tokens": 35
+          },
+          "total_tokens": 165
+        }
+      },
+      "successful_attempt_latency_s": 2.4414600630043424
+    },
+    "cascade_escalate": true,
+    "consistency_calls": []
+  },
+  {
+    "id": "digest_01",
+    "rating": 5,
+    "rating_call": {
+      "attempts": 1,
+      "cache_hit": true,
+      "key": "ad3bfe02025b9b99a003bc2605c06af8f04e8b40f2b1c10d4acb98a071ae89ec",
+      "latency_s": 1.2728777270021965,
+      "output": "5",
+      "request": {
+        "base_url": "http://127.0.0.1:8081/v1",
+        "messages": [
+          {
+            "content": "Rate how difficult this task is for you, from 1 (easy) to 10 (hard). Output ONLY one integer.",
+            "role": "system"
+          },
+          {
+            "content": "Write a concise daily digest for the morning lab notes desk. Use the supplied fictional facts.\nFictional news items:\nAster released a tiny language model with 12 supported languages.\nBirch opened 3 regional data centers for researchers.\nCobalt cut inference latency by 18 percent in its internal benchmark.\nDune announced a gaming headset; omit this consumer item.\nConstraints (all required):\nUse exactly the keys \"title\" and \"bullets\". The title must be a nonempty string; bullets must be an array of nonempty strings.\nExactly 2 bullets; each at most 12 whitespace-separated words.\nTitle at most 40 characters, including spaces.\nMention all of these whole terms in the bullets (case-insensitive): Aster, 12, Birch, 3.\nDo not mention any of these whole terms anywhere in title or bullets (case-insensitive): Dune.\nReturn only the JSON object, without Markdown fences or commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "params": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "max_tokens": 12,
+          "seed": 20261110,
+          "temperature": 0
+        }
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "5",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1794248016,
+        "id": "chatcmpl-gAIWAgq0FaEuHK6GCLkjhv5yTpTjKJgo",
+        "model": "../../_models/qwen3-0.6b-q8.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b12230-a4d4f2fd4",
+        "timings": {
+          "cache_n": 3,
+          "predicted_ms": 30.403,
+          "predicted_n": 2,
+          "predicted_per_second": 32.89149097128573,
+          "predicted_per_token_ms": 30.403,
+          "prompt_ms": 821.078,
+          "prompt_n": 240,
+          "prompt_per_second": 292.2986610285503,
+          "prompt_per_token_ms": 3.421158333333333
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 243,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          },
+          "total_tokens": 245
+        }
+      },
+      "successful_attempt_latency_s": 1.2728768230008427
+    },
+    "cascade_escalate": false,
+    "consistency_calls": []
+  }
+]

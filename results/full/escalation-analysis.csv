@@ -1,0 +1,4 @@
+category,n,escalated_count,escalated_pct,escalated_strong_solved,non_escalated_count,missed_escalations,missed_rescuable_by_strong
+code,20,17,85.0,12,3,0,0
+digest,20,9,45.0,5,11,6,3
+math,20,14,70.0,12,6,4,4

@@ -1,0 +1,407 @@
+[
+  {
+    "strategy": "always-cheap",
+    "category": "code",
+    "n": 20,
+    "quality": 0.15,
+    "ci_low": 0.0,
+    "ci_high": 0.3,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "always-cheap",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.25,
+    "ci_low": 0.09875000000000007,
+    "ci_high": 0.45,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "always-cheap",
+    "category": "math",
+    "n": 20,
+    "quality": 0.25,
+    "ci_low": 0.1,
+    "ci_high": 0.45,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.55,
+    "ci_low": 0.35,
+    "ci_high": 0.75,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.25,
+    "ci_low": 0.09875000000000007,
+    "ci_high": 0.45,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "math",
+    "n": 20,
+    "quality": 0.25,
+    "ci_low": 0.1,
+    "ci_high": 0.45,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "code",
+    "n": 20,
+    "quality": 0.35075,
+    "ci_low": 0.21759625000000002,
+    "ci_high": 0.48655499999999996,
+    "strong_call_pct": 33.065
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.35255,
+    "ci_low": 0.2034925,
+    "ci_high": 0.4921037499999992,
+    "strong_call_pct": 33.36
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "math",
+    "n": 20,
+    "quality": 0.46875,
+    "ci_low": 0.33489874999999997,
+    "ci_high": 0.6162599999999999,
+    "strong_call_pct": 33.575
+  },
+  {
+    "strategy": "oracle",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 60.0
+  },
+  {
+    "strategy": "oracle",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.65,
+    "ci_low": 0.45,
+    "ci_high": 0.85,
+    "strong_call_pct": 40.0
+  },
+  {
+    "strategy": "oracle",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 65.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.55,
+    "ci_low": 0.35,
+    "ci_high": 0.75,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.55,
+    "ci_low": 0.35,
+    "ci_high": 0.75,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.5,
+    "ci_low": 0.3,
+    "ci_high": 0.7,
+    "strong_call_pct": 90.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "code",
+    "n": 20,
+    "quality": 0.7308,
+    "ci_low": 0.5345,
+    "ci_high": 0.8811025,
+    "strong_call_pct": 96.675
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.5403,
+    "ci_low": 0.34379375,
+    "ci_high": 0.7337,
+    "strong_call_pct": 96.74
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "math",
+    "n": 20,
+    "quality": 0.87735,
+    "ci_low": 0.7303912499999999,
+    "ci_high": 0.97785375,
+    "strong_call_pct": 96.585
+  },
+  {
+    "strategy": "self>3",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "self>3",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.3,
+    "ci_low": 0.1,
+    "ci_high": 0.5,
+    "strong_call_pct": 55.00000000000001
+  },
+  {
+    "strategy": "self>3",
+    "category": "math",
+    "n": 20,
+    "quality": 0.9,
+    "ci_low": 0.75,
+    "ci_high": 1.0,
+    "strong_call_pct": 100.0
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "code",
+    "n": 20,
+    "quality": 0.66175,
+    "ci_low": 0.47814749999999995,
+    "ci_high": 0.8135525,
+    "strong_call_pct": 85.33999999999999
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.50425,
+    "ci_low": 0.318745,
+    "ci_high": 0.6740049999999999,
+    "strong_call_pct": 84.74499999999999
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "math",
+    "n": 20,
+    "quality": 0.80175,
+    "ci_low": 0.664485,
+    "ci_high": 0.9034025,
+    "strong_call_pct": 84.91499999999999
+  },
+  {
+    "strategy": "self>5",
+    "category": "code",
+    "n": 20,
+    "quality": 0.15,
+    "ci_low": 0.0,
+    "ci_high": 0.3,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "self>5",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.25,
+    "ci_low": 0.09875000000000007,
+    "ci_high": 0.45,
+    "strong_call_pct": 0.0
+  },
+  {
+    "strategy": "self>5",
+    "category": "math",
+    "n": 20,
+    "quality": 0.85,
+    "ci_low": 0.7,
+    "ci_high": 1.0,
+    "strong_call_pct": 95.0
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "code",
+    "n": 20,
+    "quality": 0.33755,
+    "ci_low": 0.20579125,
+    "ci_high": 0.4743137499999999,
+    "strong_call_pct": 31.295
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.3482,
+    "ci_low": 0.19904875,
+    "ci_high": 0.4904412499999992,
+    "strong_call_pct": 31.564999999999998
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "math",
+    "n": 20,
+    "quality": 0.45965,
+    "ci_low": 0.32534875,
+    "ci_high": 0.6101012499999999,
+    "strong_call_pct": 32.14
+  },
+  {
+    "strategy": "cascade",
+    "category": "code",
+    "n": 20,
+    "quality": 0.75,
+    "ci_low": 0.55,
+    "ci_high": 0.9,
+    "strong_call_pct": 85.0
+  },
+  {
+    "strategy": "cascade",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.5,
+    "ci_low": 0.3,
+    "ci_high": 0.7,
+    "strong_call_pct": 45.0
+  },
+  {
+    "strategy": "cascade",
+    "category": "math",
+    "n": 20,
+    "quality": 0.7,
+    "ci_low": 0.5,
+    "ci_high": 0.9,
+    "strong_call_pct": 70.0
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "code",
+    "n": 20,
+    "quality": 0.55445,
+    "ci_low": 0.39875,
+    "ci_high": 0.69120875,
+    "strong_call_pct": 67.135
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "digest",
+    "n": 20,
+    "quality": 0.4478,
+    "ci_low": 0.29459375000000004,
+    "ci_high": 0.59805625,
+    "strong_call_pct": 66.28500000000001
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "math",
+    "n": 20,
+    "quality": 0.683,
+    "ci_low": 0.56438,
+    "ci_high": 0.7956074999999999,
+    "strong_call_pct": 66.58000000000001
+  }
+]

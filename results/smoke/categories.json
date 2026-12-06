@@ -1,0 +1,698 @@
+[
+  {
+    "strategy": "always-cheap",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "always-cheap",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "always-cheap",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "always-strong",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "heuristic",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@heuristic",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "oracle",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "oracle",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "oracle",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>0",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "random@self>0",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>1",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "random@self>1",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>2",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>2",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>2",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>2",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>2",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "random@self>2",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>3",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>3",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>3",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "random@self>3",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>4",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>4",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>4",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>4",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>4",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "random@self>4",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>5",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>5",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>5",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>5",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>6",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>6",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>6",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>6",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>6",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>6",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>7",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>7",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>7",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>7",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>7",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>7",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>8",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>8",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>8",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>8",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>8",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>8",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>9",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>9",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>9",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>9",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>9",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>9",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>10",
+    "category": "code",
+    "n": 1,
+    "quality": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  {
+    "strategy": "self>10",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "self>10",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@self>10",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@self>10",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@self>10",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "cascade",
+    "category": "code",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "cascade",
+    "category": "digest",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "cascade",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "code",
+    "n": 1,
+    "quality": 0.341,
+    "ci_low": 0.341,
+    "ci_high": 0.341
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "digest",
+    "n": 1,
+    "quality": 0.644,
+    "ci_low": 0.644,
+    "ci_high": 0.644
+  },
+  {
+    "strategy": "random@cascade",
+    "category": "math",
+    "n": 1,
+    "quality": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+  }
+]

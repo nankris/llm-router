@@ -1,0 +1,32 @@
+[
+  {
+    "category": "code",
+    "n": 20,
+    "escalated_count": 17,
+    "escalated_pct": 85.0,
+    "escalated_strong_solved": 12,
+    "non_escalated_count": 3,
+    "missed_escalations": 0,
+    "missed_rescuable_by_strong": 0
+  },
+  {
+    "category": "digest",
+    "n": 20,
+    "escalated_count": 9,
+    "escalated_pct": 45.0,
+    "escalated_strong_solved": 5,
+    "non_escalated_count": 11,
+    "missed_escalations": 6,
+    "missed_rescuable_by_strong": 3
+  },
+  {
+    "category": "math",
+    "n": 20,
+    "escalated_count": 14,
+    "escalated_pct": 70.0,
+    "escalated_strong_solved": 12,
+    "non_escalated_count": 6,
+    "missed_escalations": 4,
+    "missed_rescuable_by_strong": 4
+  }
+]
